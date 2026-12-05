@@ -49,3 +49,23 @@ Seeking opportunities as a Python Developer, AI/ML Intern or Software Developer 
 * GitHub: https://github.com/deekshahv47-byte
 
 ⭐ Thanks for visiting my profile!
+
+💻 Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,fastapi,flask,sqlite,mysql,git,github,vscode" />
+</p>
+
+📊 GitHub Overview
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=deekshahv47-byte&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deekshahv47-byte&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+✨ Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=deekshahv47-byte&color=blueviolet&style=for-the-badge" />
+</p>
+
